@@ -1,0 +1,8 @@
+// 构建期生成的版本头（ADR-0143）：`CMakeLists.txt` 的 project(VERSION) 是唯一真源。
+// 不要手改生成物；改版本号只改 CMakeLists.txt。
+#pragma once
+
+#define JIWEI_APP_VERSION "@PROJECT_VERSION@"
+#define JIWEI_APP_VERSION_MAJOR @PROJECT_VERSION_MAJOR@
+#define JIWEI_APP_VERSION_MINOR @PROJECT_VERSION_MINOR@
+#define JIWEI_APP_VERSION_PATCH @PROJECT_VERSION_PATCH@

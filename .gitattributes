@@ -1,0 +1,12 @@
+# 换行与二进制判定
+#
+# core.autocrlf 只负责把文本在入库时归一化，判定"哪些是文本"仍靠内容嗅探；
+# 显式声明后 diff / merge / checkout 的行为才在各台机器上一致。
+# 入库一律 LF，工作区按各自的 core.autocrlf 落地（本机是 true → CRLF）。
+
+* text=auto
+
+# 音频、图标是二进制：禁止换行转换，也不做文本 diff
+*.aac binary
+*.ico binary
+*.png binary

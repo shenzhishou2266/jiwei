@@ -1,0 +1,11 @@
+[package]
+name = "jiwei-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+# preserve_order：写出 WPF Preserve 格式时保持字段顺序（与 C# 输出一致）
+serde_json = { version = "1", features = ["preserve_order"] }
+serde_repr = "0.1"

@@ -1,0 +1,13 @@
+[package]
+name = "jiwei-ffi-c"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+# staticlib：供 C++/CMake 静态链接；rlib：供本工作区内测试与复用
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+jiwei-core = { path = "../jiwei-core" }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+serde_json = { version = "1", features = ["preserve_order"] }
